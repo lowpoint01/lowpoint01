@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+<title>Lowpoint · Personal AI &amp; Agent Tools</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#091422"/><stop offset="1" stop-color="#102e40"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#479bfa" stop-opacity="0"/><stop offset=".55" stop-color="#61f5cc"/><stop offset="1" stop-color="#70abff"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#98cee4" opacity=".22"/></pattern>
+</defs>
+<rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="260" fill="url(#dots)"/>
+<g fill="none" stroke="url(#line)" stroke-width="1.6">
+<path opacity="1.00" d="M460 90 C650 -50 730 203 850 203 S1030 -70 1200 100"/>
+<path opacity="0.97" d="M460 95 C650 -40 730 198 850 198 S1030 -61 1200 104"/>
+<path opacity="0.95" d="M460 100 C650 -30 730 193 850 193 S1030 -52 1200 108"/>
+<path opacity="0.92" d="M460 105 C650 -20 730 188 850 188 S1030 -43 1200 112"/>
+<path opacity="0.90" d="M460 110 C650 -10 730 183 850 183 S1030 -34 1200 116"/>
+<path opacity="0.87" d="M460 115 C650 0 730 178 850 178 S1030 -25 1200 120"/>
+<path opacity="0.84" d="M460 120 C650 10 730 173 850 173 S1030 -16 1200 124"/>
+<path opacity="0.82" d="M460 125 C650 20 730 168 850 168 S1030 -7 1200 128"/>
+<path opacity="0.79" d="M460 130 C650 30 730 163 850 163 S1030 2 1200 132"/>
+<path opacity="0.77" d="M460 135 C650 40 730 158 850 158 S1030 11 1200 136"/>
+<path opacity="0.74" d="M460 140 C650 50 730 153 850 153 S1030 20 1200 140"/>
+<path opacity="0.71" d="M460 145 C650 60 730 148 850 148 S1030 29 1200 144"/>
+<path opacity="0.69" d="M460 150 C650 70 730 143 850 143 S1030 38 1200 148"/>
+<path opacity="0.66" d="M460 155 C650 80 730 138 850 138 S1030 47 1200 152"/>
+<path opacity="0.64" d="M460 160 C650 90 730 133 850 133 S1030 56 1200 156"/>
+<path opacity="0.61" d="M460 165 C650 100 730 128 850 128 S1030 65 1200 160"/>
+<path opacity="0.58" d="M460 170 C650 110 730 123 850 123 S1030 74 1200 164"/>
+<path opacity="0.56" d="M460 175 C650 120 730 118 850 118 S1030 83 1200 168"/>
+<path opacity="0.53" d="M460 180 C650 130 730 113 850 113 S1030 92 1200 172"/>
+<path opacity="0.51" d="M460 185 C650 140 730 108 850 108 S1030 101 1200 176"/>
+<path opacity="0.48" d="M460 190 C650 150 730 103 850 103 S1030 110 1200 180"/>
+<path opacity="0.45" d="M460 195 C650 160 730 98 850 98 S1030 119 1200 184"/>
+<path opacity="0.43" d="M460 200 C650 170 730 93 850 93 S1030 128 1200 188"/>
+<path opacity="0.40" d="M460 205 C650 180 730 88 850 88 S1030 137 1200 192"/>
+<path opacity="0.38" d="M460 210 C650 190 730 83 850 83 S1030 146 1200 196"/>
+<path opacity="0.35" d="M460 215 C650 200 730 78 850 78 S1030 155 1200 200"/>
+<path opacity="0.32" d="M460 220 C650 210 730 73 850 73 S1030 164 1200 204"/>
+<path opacity="0.30" d="M460 225 C650 220 730 68 850 68 S1030 173 1200 208"/>
+</g>
+<circle cx="850" cy="203" r="13" fill="#65ffd5" opacity=".2"/><circle cx="850" cy="203" r="6" fill="#91ffe1"/>
+<text x="62" y="139" font-family="Arial,sans-serif" font-size="96" font-weight="700" letter-spacing="-4" fill="#f1f8ff">Lowpoint</text>
+<text x="68" y="194" font-family="monospace" font-size="23" letter-spacing="3" fill="#78eaca">PERSONAL AI &amp; AGENT TOOLS</text>
+</svg>
