@@ -1,33 +1,41 @@
-<p align="center">
-  <img src="./banner.svg" width="100%" alt="Lowpoint · Personal AI & Agent Tools">
-</p>
+<p align="center"><img width="100%" src="./banner.svg" alt="Lowpoint · Personal AI &amp; Developer Tools"></p>
 
-# 你好，我是 Lowpoint
+<p align="center"><b>简体中文</b>　 /　 <a href="README_EN.md">English</a></p>
 
-我用 TypeScript 做能记住项目进度的本地助手，用 Python 和 Vue 做面向独立开发者的 AI 信息工具。
+## 你好，我是 Lowpoint
 
-## 我在做的两个项目
+我在做两件自己每天都用得上的工具。重新打开一个项目时，我希望助手记得上次做到哪一步。早上看 AI 新闻时，我希望同一条发布只读一次。
 
-### [JARVIS-OS](https://github.com/lowpoint01/JARVIS-OS) · 本地个人助手
+### [JARVIS-OS · 本地个人助手](https://github.com/lowpoint01/JARVIS-OS)
 
-隔了几天再打开一个项目，我希望助手能接着上次的进度工作。为此，我在探索怎样保存和召回长期记忆，以及助手在调用工具前，什么时候应该停下来等人确认。
+[![JARVIS-OS · 本地个人助手](assets/jarvis.svg)](https://github.com/lowpoint01/JARVIS-OS)
 
-[记忆模块](https://github.com/lowpoint01/JARVIS-OS/tree/main/src/memory) · [工具执行](https://github.com/lowpoint01/JARVIS-OS/tree/main/src/tool-runtime) · [设计文档](https://github.com/lowpoint01/JARVIS-OS/tree/main/docs)
+告诉助手“这个项目用 pnpm”，再约好明天提醒你跑测试。这里展示了如何区分长期偏好、定时提醒和执行前确认。
 
-### [WelOPC](https://github.com/lowpoint01/welopc.com) · AI 信息雷达
+**[模拟对话 GIF](https://github.com/lowpoint01/JARVIS-OS/blob/main/docs/readme/demo.gif)** · [记忆模块](https://github.com/lowpoint01/JARVIS-OS/tree/main/src/memory) · [安全策略](https://github.com/lowpoint01/JARVIS-OS/tree/main/src/safety)
 
-同一条模型发布消息，常常会在几个渠道反复出现。WelOPC 将多源信息去重，按主题筛选并整理成日报。我还单独做了一个面向一人公司的栏目，关注获客、内容制作和交付工具。
+### [WelOPC · AI 信息雷达](https://github.com/lowpoint01/welopc.com)
 
-[信息采集与筛选](https://github.com/lowpoint01/welopc.com/tree/main/app/src/ecom_research) · [AI HOT 工作台](https://github.com/lowpoint01/welopc.com/tree/main/app/frontend-vue) · [Agent 场景包](https://github.com/lowpoint01/welopc.com/tree/main/app/agent-vue)
+[![WelOPC · AI 信息雷达](assets/welopc.svg)](https://github.com/lowpoint01/welopc.com)
+
+把 RSS、GitHub 和社区里的重复报道合并成 AI 日报。想看具体工具怎么用，可以从场景包里的岗位、工作流和交付样例开始。
+
+**[场景包演示 GIF](https://github.com/lowpoint01/welopc.com/blob/main/docs/readme/demo.gif)** · [内容筛选](https://github.com/lowpoint01/welopc.com/tree/main/app/src/ecom_research) · [前端工作台](https://github.com/lowpoint01/welopc.com/tree/main/app/frontend-vue)
 
 ## 技术栈
 
-| 开发方向 | 在项目中使用的工具 |
-| --- | --- |
-| 本地助手与实时通信 | TypeScript · Node.js · WebSocket · Vitest |
-| 信息采集与处理 | Python · Beautiful Soup · pandas · SQLite |
-| 前端工作台 | Vue 3 · Pinia · TypeScript · Vite |
+<p align="center"><img src="assets/typescript.svg" width="23%" alt="typescript"> <img src="assets/nodedotjs.svg" width="23%" alt="nodedotjs"> <img src="assets/python.svg" width="23%" alt="python"> <img src="assets/sqlite.svg" width="23%" alt="sqlite"></p>
+
+<p align="center"><img src="assets/vuedotjs.svg" width="23%" alt="vuedotjs"> <img src="assets/vite.svg" width="23%" alt="vite"> <img src="assets/vitest.svg" width="23%" alt="vitest"> <img src="assets/pandas.svg" width="23%" alt="pandas"></p>
+
+## 开源数据
+
+![Public repositories, stars, forks and language mix](assets/stats.svg)
+
+仓库、Star 和 Fork 合计覆盖全部公开仓库。语言占比按两个主力项目的代码字节数计算。 [每周更新记录](https://github.com/lowpoint01/lowpoint01/actions/workflows/stats.yml)
 
 ---
 
-**你最想交给 AI 的一件重复工作是什么？** 欢迎在 [JARVIS-OS](https://github.com/lowpoint01/JARVIS-OS/issues) 或 [WelOPC](https://github.com/lowpoint01/welopc.com/issues) 的 Issues 里分享你的工作流程。
+**你希望 AI 帮你记住什么，或替你过滤哪些信息？** 欢迎分享一个具体场景。
+
+[JARVIS-OS Issues](https://github.com/lowpoint01/JARVIS-OS/issues) · [WelOPC Issues](https://github.com/lowpoint01/welopc.com/issues)
