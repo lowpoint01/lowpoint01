@@ -6,7 +6,7 @@ repos = json.loads(subprocess.check_output(['gh','api','--paginate','--slurp','u
 public = [r for page in repos for r in page if not r['private']]
 metrics = [(len(public),'Public repos'),(sum(r['stargazers_count'] for r in public),'Stars'),(sum(r['forks_count'] for r in public),'Forks')]
 counts = collections.Counter()
-for project in ['JARVIS-OS','welopc.com']:
+for project in ['welopc.com','JARVIS-OS','yudun']:
     counts.update(get('repos/lowpoint01/'+project+'/languages'))
 top = counts.most_common(4)
 total = sum(counts.values())
@@ -17,7 +17,7 @@ svg = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" width="
 for i,(value,label) in enumerate(metrics):
     x=40+320*i
     svg.append(f'<text font-size="38" font-weight="bold" x="{x}" y="67">{value}</text><text font-size="20" x="{x+92}" y="64" fill="#bccde3">{label}</text>')
-svg.append('<text x="40" y="120" font-size="16" letter-spacing="2" fill="#a4b9d9">JARVIS-OS + WelOPC    /    LANGUAGE BYTES</text>')
+svg.append('<text x="40" y="120" font-size="16" letter-spacing="2" fill="#a4b9d9">WelOPC + JARVIS-OS + Yudun   /   LANGUAGE BYTES</text>')
 x=40
 for i,((lang,value),color) in enumerate(zip(top,['#5adac6','#ffcc6a','#7baaff','#bd93ff','#92a2bc'])):
     frac=value/total

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 216" width="400" height="216"><title>Yudun</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#103f39"/><stop offset="1" stop-color="#090f20"/></linearGradient></defs><rect width="400" height="216" rx="20" fill="url(#bg)"/>
+<text x="24" y="46" fill="#62efbf" font-family="monospace" font-size="22">03 / DATA REVIEW</text><g transform="translate(330 69) scale(.82)"><g stroke="#62efbf" stroke-width="4" fill="none"><path d="M0 -49Q19 -36 43 -33Q43 26 0 53Q-43 26 -43 -33Q-19 -36 0 -49Z"/><path stroke-width="2" d="M0 -39L34 -26Q34 20 0 43Q-34 20 -34 -26Z"/><path d="M-17 0L-5 13 19 -13" stroke-width="6" stroke-linecap="round"/></g></g>
+<text x="22" y="139" fill="white" font-size="49" font-family="Arial,sans-serif" font-weight="bold" letter-spacing="-2">Yudun</text>
+<text x="25" y="185" fill="#62efbf" font-family="Arial,sans-serif" font-size="24">Python · scikit-learn</text></svg>
